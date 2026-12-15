@@ -520,6 +520,179 @@
         "osx64",
         "win64"
       ]
+    },
+    {
+      "release": "codeql-bundle-v2.27.7",
+      "cli_version": "2.27.7",
+      "source_repository": "github/codeql-action",
+      "pack_fingerprint": "3a74dd2b0cfd1d0fd5e3c18b6c71be8d626ee5d3fba1a68b802a1e84fd98e5fa",
+      "source_assets": [
+        {
+          "name": "codeql-bundle.tar.gz",
+          "url": "https://github.com/github/codeql-action/releases/download/codeql-bundle-v2.27.7/codeql-bundle.tar.gz",
+          "sha256": "93318134e4b3b3a1e7c83b6a71b71789d5d2412781713bf6ac2a4aaac54bd3ec",
+          "size": 1745021647,
+          "platform": "all"
+        },
+        {
+          "name": "codeql-bundle-linux64.tar.gz",
+          "url": "https://github.com/github/codeql-action/releases/download/codeql-bundle-v2.27.7/codeql-bundle-linux64.tar.gz",
+          "sha256": "3305b7323394d5a0e31b1804bdb6869ecb79417d14b8a7d1ae66e5fdc347ff60",
+          "size": 696161987,
+          "platform": "linux64"
+        },
+        {
+          "name": "codeql-bundle-osx64.tar.gz",
+          "url": "https://github.com/github/codeql-action/releases/download/codeql-bundle-v2.27.7/codeql-bundle-osx64.tar.gz",
+          "sha256": "28d9d65c3f477c859927e6c1cc6b52ae9c8939b310876ab130e862634cdff4ad",
+          "size": 1260491289,
+          "platform": "osx64"
+        },
+        {
+          "name": "codeql-bundle-win64.tar.gz",
+          "url": "https://github.com/github/codeql-action/releases/download/codeql-bundle-v2.27.7/codeql-bundle-win64.tar.gz",
+          "sha256": "567208220678647fa65691b3b697beea6d942c3c751bb3719575a36222929c56",
+          "size": 699996156,
+          "platform": "win64"
+        }
+      ],
+      "cache_release": "codeql-compilation-cache-v2.27.7",
+      "cache_format": 1,
+      "compilation_caches": {
+        "codeql/actions-all": {
+          "language": "actions",
+          "query_packs": [
+            "codeql/actions-queries@0.6.41"
+          ],
+          "asset": {
+            "name": "codeql-compilation-cache-actions.tar.gz",
+            "url": "https://github.com/advanced-security/codeql-bundle/releases/download/codeql-compilation-cache-v2.27.7/codeql-compilation-cache-actions.tar.gz",
+            "sha256": "a8f6f1853dbd626604ad94c1fc0cc5f2200afbb4f71c297691ef875930d1f811",
+            "size": 10544262
+          }
+        },
+        "codeql/cpp-all": {
+          "language": "cpp",
+          "query_packs": [
+            "codeql/cpp-examples@0.0.0",
+            "codeql/cpp-queries@1.10.2"
+          ],
+          "asset": {
+            "name": "codeql-compilation-cache-cpp.tar.gz",
+            "url": "https://github.com/advanced-security/codeql-bundle/releases/download/codeql-compilation-cache-v2.27.7/codeql-compilation-cache-cpp.tar.gz",
+            "sha256": "4010b88998a94276d4b5685352e44920e3492d9c39e0954e8734056a3463871b",
+            "size": 64706214
+          }
+        },
+        "codeql/csharp-all": {
+          "language": "csharp",
+          "query_packs": [
+            "codeql/csharp-examples@0.0.0",
+            "codeql/csharp-queries@1.11.2"
+          ],
+          "asset": {
+            "name": "codeql-compilation-cache-csharp.tar.gz",
+            "url": "https://github.com/advanced-security/codeql-bundle/releases/download/codeql-compilation-cache-v2.27.7/codeql-compilation-cache-csharp.tar.gz",
+            "sha256": "c467260184bf342ff011e6516a94c2882951fcfc5bfe556d464c749617b9da52",
+            "size": 51195905
+          }
+        },
+        "codeql/go-all": {
+          "language": "go",
+          "query_packs": [
+            "codeql/go-examples@0.0.0",
+            "codeql/go-queries@1.6.16"
+          ],
+          "asset": {
+            "name": "codeql-compilation-cache-go.tar.gz",
+            "url": "https://github.com/advanced-security/codeql-bundle/releases/download/codeql-compilation-cache-v2.27.7/codeql-compilation-cache-go.tar.gz",
+            "sha256": "d86ee8fc2ec76580cda6cc642af6ef49e00e432e4f568853784d38303c524740",
+            "size": 38608682
+          }
+        },
+        "codeql/java-all": {
+          "language": "java",
+          "query_packs": [
+            "codeql/java-examples@0.0.0",
+            "codeql/java-queries@1.12.2"
+          ],
+          "asset": {
+            "name": "codeql-compilation-cache-java.tar.gz",
+            "url": "https://github.com/advanced-security/codeql-bundle/releases/download/codeql-compilation-cache-v2.27.7/codeql-compilation-cache-java.tar.gz",
+            "sha256": "8f7cfa23d94d729f1146ed77c46d61b48074ef63dd48273c7480ab1adc1173c1",
+            "size": 348890124
+          }
+        },
+        "codeql/javascript-all": {
+          "language": "javascript",
+          "query_packs": [
+            "codeql/actions-queries@0.6.41",
+            "codeql/javascript-examples@0.0.0",
+            "codeql/javascript-queries@2.5.2"
+          ],
+          "asset": {
+            "name": "codeql-compilation-cache-javascript.tar.gz",
+            "url": "https://github.com/advanced-security/codeql-bundle/releases/download/codeql-compilation-cache-v2.27.7/codeql-compilation-cache-javascript.tar.gz",
+            "sha256": "bb5166b49ab5eb6bf4a0dd65212c35f1c66448e4c41eb04e97c938f67462ba13",
+            "size": 129775393
+          }
+        },
+        "codeql/python-all": {
+          "language": "python",
+          "query_packs": [
+            "codeql/python-examples@0.0.0",
+            "codeql/python-queries@1.9.2"
+          ],
+          "asset": {
+            "name": "codeql-compilation-cache-python.tar.gz",
+            "url": "https://github.com/advanced-security/codeql-bundle/releases/download/codeql-compilation-cache-v2.27.7/codeql-compilation-cache-python.tar.gz",
+            "sha256": "cff9ab3257ee3c3c4514949226c55bff94f89d148974b6cf1e5a59c3cfad4098",
+            "size": 55435369
+          }
+        },
+        "codeql/ruby-all": {
+          "language": "ruby",
+          "query_packs": [
+            "codeql/ruby-examples@0.0.0",
+            "codeql/ruby-queries@1.7.2"
+          ],
+          "asset": {
+            "name": "codeql-compilation-cache-ruby.tar.gz",
+            "url": "https://github.com/advanced-security/codeql-bundle/releases/download/codeql-compilation-cache-v2.27.7/codeql-compilation-cache-ruby.tar.gz",
+            "sha256": "ab22ae1aefc2ca83ee0b4b7e4c70a662cc976b238ebbfeb60e779ed6c0f7a15c",
+            "size": 43611877
+          }
+        },
+        "codeql/rust-all": {
+          "language": "rust",
+          "query_packs": [
+            "codeql/rust-queries@0.1.48"
+          ],
+          "asset": {
+            "name": "codeql-compilation-cache-rust.tar.gz",
+            "url": "https://github.com/advanced-security/codeql-bundle/releases/download/codeql-compilation-cache-v2.27.7/codeql-compilation-cache-rust.tar.gz",
+            "sha256": "9c4b4c9a90f917683de8988481766be3241550402d69ecab0b8d87774a2a6785",
+            "size": 15113423
+          }
+        },
+        "codeql/swift-all": {
+          "language": "swift",
+          "query_packs": [
+            "codeql/swift-queries@1.4.2"
+          ],
+          "asset": {
+            "name": "codeql-compilation-cache-swift.tar.gz",
+            "url": "https://github.com/advanced-security/codeql-bundle/releases/download/codeql-compilation-cache-v2.27.7/codeql-compilation-cache-swift.tar.gz",
+            "sha256": "5e45ad78b556a0e424bbbfa9b4a76172e49cde507abe1a89eadbf16b7e62fa04",
+            "size": 22002803
+          }
+        }
+      },
+      "validated_platforms": [
+        "linux64",
+        "osx64",
+        "win64"
+      ]
     }
   ]
 }
